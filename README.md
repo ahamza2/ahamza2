@@ -7,10 +7,10 @@
 
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif"
     width="30px" height="30px">, I'm AARAB Hamza</h1>
-     <p align = "center">
+     <!-- <p align = "center">
 	<a href="https://github.com/oakoudad/badge42">
 		<img src="https://badge.mediaplus.ma/binary/haarab" alt="haarab's 42 stats" />
-	</a>
+	</a> -->
 </p>
 <!-- 	<a href="https://github.com/ahamza2">
 <!-- 		<img align="center" src="https://badge.mediaplus.ma/greenbinary/haarab" alt="haarab's 42 stats" /> -->
